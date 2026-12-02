@@ -1,0 +1,36 @@
+
+    body {
+    background-color: lavender;
+    font-family: Arial;
+    text-align: center;
+    margin: 20px;
+}
+
+h1 {
+    color: white;
+    background-color: purple;
+    padding: 20px;
+}
+
+h2 {
+    color: darkred;
+    background-color: lightyellow;
+    padding: 20px;
+}
+
+p {
+    color: darkblue;
+    font-size: 20px;
+    background-color: white;
+    padding: 15px;
+}
+
+button {
+    background-color: green;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 20px;
+}
+
