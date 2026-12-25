@@ -1,0 +1,14 @@
+ let isPassed = true;
+
+    document.write("Primitive Value: " + isPassed + "<br>");
+
+    // Boolean conversion
+    document.write("Boolean(10): " + Boolean(10) + "<br>");
+    document.write("Boolean(0): " + Boolean(0) + "<br>");
+    document.write("Boolean('Hello'): " + Boolean("Hello") + "<br>");
+    document.write("Boolean(''): " + Boolean("") + "<br>");
+
+    // Boolean object
+    let result = new Boolean(false);
+    document.write("Boolean Object Value: " + result.valueOf() + "<br>");
+    document.write("Boolean Object Type: " + typeof result);

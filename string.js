@@ -1,0 +1,10 @@
+
+    let str = "  JavaScript Programming  ";
+    document.write("Original String: " + str + "<br>");
+    document.write("Length: " + str.length + "<br>");
+    document.write("Uppercase: " + str.toUpperCase() + "<br>");
+    document.write("Lowercase: " + str.toLowerCase() + "<br>");
+    document.write("Character at index 2: " + str.charAt(2) + "<br>");
+    document.write("Index of Script: " + str.indexOf("Script") + "<br>");
+    document.write("After trim: " + str.trim() + "<br>");
+    document.write("Includes Java: " + str.includes("Java"));
