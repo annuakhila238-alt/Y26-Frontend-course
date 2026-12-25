@@ -1,0 +1,4 @@
+*.html -linguist-documentation
+*.js -linguist-documentation
+*.css -linguist-documentation
+*.CSS -linguist-documentation
